@@ -4,7 +4,7 @@ int main()
 float sub1, sub2, sub3, average ;
 printf(" Enter marks in all three subjects\n ", sub1, sub2, sub3);
 scanf("%f%f%f", &sub1, &sub2, &sub3);
-printf("Total marks scored=%2.f\n", sub1+sub2+sub3);
+printf("Total marks scored=%.2f\n", sub1+sub2+sub3);
 average = (sub1+sub2+sub3)/3 ;
 printf("Average marks scored=%.2f\n", average);
 if ( sub1<35 || sub2<35 || sub3<35)
@@ -20,3 +20,4 @@ else if (average >=35)
 else
 {printf(" You have failed");}
 }
+
