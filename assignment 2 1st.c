@@ -3,14 +3,14 @@ int main()
 {
 printf("Enter two numbers\n");
  int a, b;
- scanf("%d %d",&a,b);
+ scanf("%d %d",&a,&b);
  if (a>b)
 {
- printf("number is larger",a);
+ printf("1st number is larger");
 }
 else
 {
-printf("number is smaller",b);
+printf("1st number is smaller");
 }
 return 0;
 }
